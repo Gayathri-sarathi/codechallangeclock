@@ -1,0 +1,53 @@
+body{
+    background-image: url("bg1.jpg");
+    background-size:cover;
+}
+.stopwatch{
+    background-image: url("bb1.jpg");
+    border: 1px solid darkgoldenrod;
+    height: 100px;
+    width: 300px;
+    border-radius: 30px;
+    padding:90px;
+    margin: 100px;
+    margin-left: 150px;
+ 
+}
+
+h1{
+
+    color: rgb(3, 64, 17);
+    font-family: monotype corsiva;
+    font-size: 60px;
+    text-align: center;
+    border: 1px solid darkgreen;
+    border-radius: 30px;
+    width: 400px;
+    margin: auto;
+    background: linear-gradient(rgb(206, 130, 130), rgb(140, 179, 140),rgb(232, 232, 143));
+}
+#display{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 60px;
+    margin-left: 30px;
+    color: rgb(154, 232, 228);
+}
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: 300;
+    margin: 5px;
+    cursor: pointer;
+    border:3px solid rgb(12, 139, 108);
+    border-radius: 5px;
+    color: #df1e9b;
+
+}
+button:hover{
+
+    font-size: 10px;
+}
+
+#startBtn { background-color: #e8ebe3; }
+#stopBtn { background-color: #e8ebe3;  }
+#resetBtn { background-color: #e8ebe3;  }
